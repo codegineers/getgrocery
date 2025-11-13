@@ -1,0 +1,35 @@
+{
+  "development": {
+    "username": "postgres",
+    "password": "p@ssw0rd!",
+    "database": "groceries",
+    "host": "localhost",
+    "dialect": "postgres"
+  },
+  "test": {
+    "username": "clkbezttdrguys",
+    "password": "5f4dbf426f7ec9e5e40fdf4cb9adf986e7b5ab1349acbcdec3e17e9669834d71",
+    "database": "d3hdc5gqiceb3n",
+    "host": "ec2-23-23-78-213.compute-1.amazonaws.com",
+    "dialect": "postgres",
+    "ssl":true,
+    "dialectOptions":{
+      "ssl":{
+         "require":true
+      }
+    }
+  },
+  "production": {
+    "username": "postgres",
+    "password": "REMs6\"acetyl",
+    "database": "groceries",
+    "host": "localhost",
+    "dialect": "postgres",
+    "ssl":true,
+    "dialectOptions":{
+      "ssl":{
+         "require":true
+      }
+    }
+  }
+}

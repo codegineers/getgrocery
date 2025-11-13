@@ -1,0 +1,49 @@
+# --- Security & Credentials ---
+# Never commit sensitive files!
+.env
+.env.local
+*.secret
+*.pem
+*.key
+
+# --- Dependencies ---
+# Folders for project dependencies
+node_modules/
+bower_components/
+vendor/
+
+# Python virtual environments
+venv/
+env/
+.venv/
+
+# --- Build & Compiled Output ---
+# Folders for built project files
+dist/
+build/
+public/
+out/
+
+# --- OS-specific Files ---
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# --- Logs & Caches ---
+*.log
+npm-debug.log*
+yarn-error.log
+.npm/
+.cache/
+
+# --- IDE/Editor Folders ---
+.vscode/
+.idea/
+*.swp
+*.swo

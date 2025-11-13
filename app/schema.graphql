@@ -1,0 +1,197 @@
+schema {
+  query: Root
+  mutation: Mutation
+  subscription: Subscription
+}
+
+interface Node {
+  id: ID!
+}
+
+type Root {
+  viewer: viewer
+}
+
+type Subscription {
+  customerOrder(UserId: ID): orderEdges
+  shopStatus: shopEdges
+}
+
+type Mutation {
+  createDemoUser(input: userInput): User
+  createUser(input: userInput) : User
+  userLogin(input: userInput) : User
+  setNotificationId(input: userInput): String
+  userLogout: User
+  addCartItem(input: cartInput): Cart
+  deleteCartItem(input: cartInput): Cart
+  deleteCart(input: cartInput): Cart
+  updateCartItem(input: cartInput): Cart
+  requestOrder(input: requestOrderInput): Cart
+}
+
+input requestOrderInput {
+  OrderItemId: ID
+  deliveryAddress: String
+  UserId: ID
+  mobile: String
+}
+
+input cartInput {
+  item: item
+  OrderItemId: ID
+  ShopId: ID
+  id: ID
+  UserId: ID
+}
+
+input item {
+  name: String
+  quantity: Int
+  price: Int
+}
+
+input userInput {
+  UserId: ID
+  email: String
+  password: String
+  mobile: String
+  notificationId: String
+}
+
+type viewer {
+  id: ID!
+  userLogin(email: String): User
+  shops(location: String, first:Int): Shop
+  categories(shopId: ID): Category
+  subCategories(CategoryId: ID!, ShopId: ID) : [SubCategory]
+  items(SubCategoryId: ID, ItemIds: [ID]): Item
+  shopItems(ShopId: ID, SubCategoryId:ID, first: Int, after:Int): Item
+  carts(UserId: ID, status: [String], OrderId: ID, first: Int): Cart
+  orders(UserId: ID, first: Int): Order
+  searchItems(ShopId: ID, searchQuery: String): Item
+}
+
+type Order {
+  edges: [orderEdges]
+  pageInfo: PageInfo
+}
+
+type orderEdges {
+  cursor: Int
+  node: OrderNode
+}
+
+type OrderNode {
+  id: ID
+  status: String
+  orderedAt: String
+  reason: String
+  shop: SingleShop
+}
+
+type User implements Node {
+  id: ID!
+  email: String
+  mobile: String
+  password: String
+  notificationId: String
+}
+
+type SingleShop implements Node {
+  id: ID!
+  name: String
+  location: String
+  mobile: String
+  image: String
+  status: Boolean
+  minOrder: Int
+  deliveryTime: String
+  ratings: Int
+}
+
+type Shop {
+  edges: [shopEdges]
+  pageInfo: PageInfo
+}
+
+type shopEdges {
+  node: shopNode
+  cursor: Int
+}
+
+type shopNode implements Node {
+  id: ID!
+  name: String
+  location: String
+  mobile: String
+  image: String
+  status: Boolean
+  minOrder: Int
+  deliveryTime: String
+  ratings: Int
+}
+
+type Cart {
+  edges: [cartEdges]
+  pageInfo: PageInfo
+  deletedId: ID
+  deletedIds: [ID]
+}
+
+type cartEdges {
+  cursor: Int
+  node: cartNode
+}
+
+type cartNode implements Node {
+  id: ID!
+  quantity: Int
+  price: Int
+  name: String
+  message: String
+}
+
+type Item {
+  pageInfo: PageInfo
+  edges: [itemEdge]
+}
+
+type itemEdge {
+  cursor: Int
+  node: itemNode
+}
+
+type itemNode implements Node {
+  id: ID!,
+  name: String,
+  price: Int
+  imageUrl: String
+}
+
+type Category {
+  edges: [categoryEdge]
+}
+
+type categoryEdge {
+  node: categoryNode
+}
+
+type categoryNode implements Node {
+  id: ID!
+  name: String
+  image: String
+}
+
+
+type SubCategory {
+  id: String,
+  name: String
+}
+
+type PageInfo {
+  hasNextPage: Boolean!
+  hasPreviousPage: Boolean!
+  startCursor: String
+  endCursor: String
+}

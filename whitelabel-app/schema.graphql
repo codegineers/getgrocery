@@ -1,0 +1,161 @@
+schema {
+  query: Root
+  mutation: Mutation
+  subscription: Subscription
+}
+
+interface Node {
+  id: ID!
+}
+
+type Root {
+  viewer: viewer
+}
+
+type Mutation {
+  addShop(input: shopInput): Shop
+  shopItem(input: itemsInput): Item
+  addNewShopItem(input: itemInput): Item
+  deleteShopItem(input: itemInput): Item
+  updateShopItem(input: itemInput): Item
+  orderConfirmation(input: orderConfirmationInput): Order
+  orderDelivered(input: orderConfirmationInput): Order
+}
+
+type Subscription {
+  orderConfirmed(ShopId: ID): orderEdge
+}
+
+input orderConfirmationInput {
+  OrderId: ID
+  status: String
+  reason: String
+}
+
+input shopInput {
+  name: String,
+  mobile: String,
+  location: String
+}
+
+input itemInput {
+  item: item
+  ShopId: ID
+  SubCategoryId: ID
+}
+
+input itemsInput {
+  items: [item],
+  ShopId: ID,
+  SubCategoryId: ID
+}
+
+input item {
+  id: ID
+  name: String
+  price: Int
+}
+
+type viewer {
+  id: ID!
+  categories(id: ID): Category
+  subCategories(CategoryId: ID!) : [SubCategory]
+  items(SubCategoryId: ID, ItemIds: [ID]): Item
+  shopItems(ShopId: ID, SubCategoryId:ID, first: Int): Item
+  orders(ShopId: ID, first:Int): Order
+  carts(UserId: ID, OrderId: ID, status:[String], first:Int): Cart
+}
+
+type Shop implements Node {
+  id: ID!
+  name: String
+  location: String
+  mobile: String
+}
+
+type Order {
+  pageInfo: PageInfo
+  edges: [orderEdge]
+}
+
+type orderEdge {
+  cursor: Int
+  node: orderNode
+}
+
+type orderNode {
+  id: ID
+  status: String
+  orderedAt: String
+  user: User
+}
+
+type Cart {
+  pageInfo: PageInfo
+  edges: [cartEdge]
+  deletedId: ID
+}
+
+type User {
+  id: ID
+  email: String
+  mobile: String
+  deliveryAddress: String
+}
+
+type cartEdge {
+  cursor: Int
+  node: cartNode
+}
+
+type cartNode implements Node {
+  id: ID!
+  name: String
+  price: Int
+  quantity: Int
+  message: String
+}
+
+type Item {
+  pageInfo: PageInfo
+  edges: [itemEdge]
+  deletedId: ID
+}
+
+type itemEdge {
+  cursor: Int
+  node: itemNode
+}
+
+type itemNode implements Node {
+  id: ID!,
+  name: String,
+  price: Int
+}
+
+type Category {
+  edges: [categoryEdge]
+}
+
+type categoryEdge {
+  node: categoryNode
+}
+
+type categoryNode implements Node {
+  id: ID!
+  name: String
+  image: String
+}
+
+
+type SubCategory {
+  id: String,
+  name: String
+}
+
+type PageInfo {
+  hasNextPage: Boolean!
+  hasPreviousPage: Boolean!
+  startCursor: String
+  endCursor: String
+}

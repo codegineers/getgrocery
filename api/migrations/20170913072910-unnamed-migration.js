@@ -1,0 +1,38 @@
+'use strict';
+
+module.exports = {
+  up: function (queryInterface, Sequelize) {
+    queryInterface.createTable(
+      'ShopItems',
+      {
+        price: {
+          type: Sequelize.FLOAT
+        },
+        createdAt: {
+          type: Sequelize.DATE
+        },
+        updatedAt: {
+          type: Sequelize.DATE
+        },
+        ShopId: {
+          type: Sequelize.INTEGER,
+          references: {
+            model: 'Shop',
+            key: 'id'
+          }
+        },
+        ItemId: {
+          type: Sequelize.INTEGER,
+          references: {
+            model: 'Item',
+            key: 'id'
+          }
+        }
+      }
+    )
+  },
+
+  down: function (queryInterface, Sequelize) {
+    queryInterface.dropTable('ShopItem')
+  }
+};

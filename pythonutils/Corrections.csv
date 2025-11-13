@@ -1,0 +1,565 @@
+Pattern,Replace
+^\.,
+1121,
+ -,-
+ g,G
+ gm|gm\.,Gm
+ kg,Kg
+ l,L
+ litre,Litre
+ ltr,Ltr
+ ml|\.ml|ml\.,Ml
+ mm,MM
+ Pc|p\.c,Pc
+ Pcs,Pcs
+ Reshener, Freshener
+ Bisconi|Biosconni,Bisconni
+ Blossomlaundry, Blossom laundry
+ Blossomlherbal. Blossoml herbal 
+Bandgood,Band good
+Boldlady,Bold lady
+Britannialittle,Britannia little
+ S$, Small
+ Tablets,Tablets
+( Large), Large
+Usa |Usa$|Usda, (Usa)
+(imp)|imp,
+(Pouch)|( Pouch), Pouch
+\.$,
+\( Keratin, Keratin
+\( Large, Large
+\(\), 
+\(Small, Small
+&00G,600G
+&0G,60G
+&0Ml,70Ml
+&50Ml,650Ml
+`S,'s
+2 In1|2In1,2 In 1
+2Light,2 Light
+3Dgums,3D gums
+6Goat, Goat
+7-Up,7Up
+7up Free,7up Diet
+A\.Riel,Ariel
+Intalli,Intelli
+Abbort|Abbottt|Abbott|Abbot,Abbott 
+Regularmint,Regular Mint 
+Supermint, Super Mint 
+Pices,Pcs
+Sesa Me-Oil,Sesame Oil
+Thou Island,Thousand Island
+Past,Paste  
+Paste, Paste 
+T-Paste|T- Paste, Tooth Paste 
+Spearmint, Spear Mint
+Acaia,Acacia
+Acne 6,Acne &
+Advenced, Advanced
+Agrbatti, Agarbatti
+Al -Shifa|Al-Shifa|alshifa,Al Shifa
+al khubz, Al-Khubz
+Al Khubz, Al-Khubz
+al shifa, Al-Shifa
+al-nuaim, Al-Nuaim
+Almond, Almond 
+Almoond, Almond
+Aloe 6,Aloe &
+Alpenliebe Just,Alpenliebe Juzt
+Alpenliebelolli,Alpenliebe Lolli
+Americangarden, American Garden
+Americangarden, American Garden
+Anti-Bac|A/BacterialAnti-Bacterial|Antibacterial|Antibaterial|Anti Bacterialterial, Anti Bacterial
+Creamlite, Cream lite
+Applei, Apple
+Apricot 6,Apricot &
+Armaf|Rmaf, Armaf
+Arq-E- Gulab|Arqe Gulab, Arq-e-Gulab
+Australia |Australia$, (Australia) 
+Austria, (Austria)
+B/ Lotion, Body Lotion
+B/Spray, Body Spray 
+Babylotion, Baby lotion
+Balanced 6,Balanced &
+Balml, Balm
+Bar B Que|Bar B.Q, Bbq
+Bar BQ, BBQ
+basmeti, Basmati
+Basmeti, Basmati
+Bathgentle, Bath gentle
+Beaquty, Beauty
+Black 6,Black &
+Bleachgold, Bleach gold
+Bluelady, Blue Lady
+Bowlow, Bow low
+Britanialittle, Britannia Little
+Brite, Brite 
+Bubblegum, Bubble gum
+Castor 6 Coconut, Castor & Coconut 
+Cghatt, Chatt
+Chicken & Vege|Chicken 6 Vegetable, Chicken & Vegetable
+Chicken 6,Chicken &
+Chicken&, Chicken &
+Chiken, Chicken
+Chilligarlic, Chilli garlic
+Chinagrass, China grass
+chinees, chinese
+chineese, chinese
+Chipcookies, Chip cookies
+Chocoate|Choclate|Chocol;Ate|Cocolate|Cokelat|Chocolay,Chocolate
+Chocolate 6 Toffees, Chocolate & Toffees 
+Chocolate 6 Vanila, Chocolate & Vanila
+Chukki, Chakki
+Clariflying, Clarifying
+classic, classic 
+Clean 6,Clean &
+Cleanse 6,Cleanse &
+Cocoktail,Cocktail
+Coconut, Coconut
+Coconut 6,Coconut &
+Coffe, Coffee 
+Coffeee, Coffee 
+Cold 6,Cold &
+color, color 
+Cond , Conditioner 
+Conditioner 6 Shampoo, Conditioner & Shampoo
+Cookies 6,Cookies &
+Cool 6,Cool &
+Cowgouda, Cow gouda
+Cowlightlow, Cow light low
+Cream 6,Cream &
+creem|crem, Cream
+Creme, Cream
+Crisp 6,Crisp &
+Cpmplete, Complete
+hard, hard 
+gloss, gloss 
+solid, solid 
+lollo, lolli 
+Blue3, Blue 3 
+Flez, Flex
+Mach3, Mach 3
+D/ Shampoo, Dandruff Shampoo
+D\., Dark
+Dandruffginger, Dandruff ginger
+Dark, Dark 
+Deens, Deen's
+Deepclean, Deep clean
+Deepl, Deep
+Delaylubricated, Delay lubricated
+Delictae, Delicate 
+Dengue 6 Malaria, Dengue & Malaria
+Devil, Devil 
+dew drink, Mountain Dew
+Dishwahliq, Dish washing 
+Distrutalight, Distruta light
+Dreamflower, Dream flower
+drink, drink 
+Dry 6,Dry &
+Duomint, Duo mint
+Ear 6,Ear &
+Ecne, Acne
+edition, edition 
+Elaichigreen, Elaichi Green
+Elivive, Elvive
+Essentialsgentle, Essentials gentle
+Eztract, Extract
+F Freshener,Freshener
+F.Foam, Facial Foam
+F.Scrub, Facial Scrub
+F/W,Face Wash
+F/Wash,Face Wash
+Face 6,Face &
+Facewash, Face wash
+Fair 6,Fair &
+fanta orange, Fanta
+Fieder, Feeder
+Fly 6,Fly &
+Flying 6,Strong &
+Flyinginsect, Flying insect
+follow, follow 
+Food, Food 
+Forset, forest
+Franganced, Fragranced
+Freash, Fresh
+Free, Free 
+Freelook, Free look
+Fresh 6 Cleaner, Fresh & Cleaner
+freshemer, Freshener
+Freshgel, Fresh gel
+Frita, Fruita
+Fruit 6,Fruit &
+gajar, gajar 
+garam, garam 
+garden, garden 
+garlic, garlic 
+garllic, garlic
+Gats By, Gatsby
+gelatine, gelatine 
+gentleman, gentleman
+gel, gel 
+germ, germ 
+germany, (Germany)
+gift, gift 
+giinger|ginseng, ginger
+Gillete|Gillette, Gillette
+ginger, ginger 
+glass, glass
+gloves, gloves
+glow, glow 
+gluco, gluco
+gms, Gm
+go Rash|go-Rash, Go Rash
+goat, goat
+gold, gold
+golden, golden 
+Goldengift, Golden Gift
+Goodylamb, Goody Lamb
+grape, grape 
+green, green 
+ground, ground 
+grove, grove 
+growing, growing 
+guard|gurd , guard 
+guava, guava 
+gulab, gulab 
+gulbahar, gulbahar
+guldasta, guldasta 
+gum, gum 
+H/Removal, Hair Removal
+H/Roll,Half Roll 
+Hair 6,Hair &
+Hairgel, Hair gel
+Hamdardghutti, Hamdard Ghutti
+Hand 6,Hand &
+Hard 6,Hard &
+Harmonygreen, Harmony green
+Harpc, Harpic
+head 6,Head &
+Head 6, Head &
+Healthy 6,Healthy &
+Healthygrowth|Heathygroth,Healthy growth
+Healty 6 Smooth, Healty & Smooth
+Heat 6,Heat &
+Hemanilive, Hemani live
+Herbiongastril, Herbion gastril
+Herbionlinkus, Herbion linkus
+Hi Jeen, Hi-Jeen
+Hide 6,Hide &
+Hog 6 Sour, Hog & Sour
+Holdlong, Hold long
+Homegreen, Home green
+Homelabe, Home labe
+honey 6,Honey &
+Hot 6,Hot &
+Hydrabadi, Hyderabadi
+Hypnotic, Hypnotic 
+Iltimate, Ultimate
+Imperialleather, Imperial leather
+India |India$, (India) 
+indonesia|Indoneia|Indo, (Indonesia)
+Inensive, Intensive
+infant, infant 
+Ingravy, In gravy
+Isoaghol, Ispaghol
+Jack N Jill|Jacknjill, Jack 'n Jill
+Jalapeno 6,Jalapeno &
+Jasmiin, Jasmin
+Jasmine 6,Jasmine &
+Jelelight, Jele light
+Jellylighty, Jelly lighty
+Jilllaysanne,Jill laysanne
+johnsons|johnson, Johnson's 
+\\S\\S\\S|\\S\\S, 
+Juniour, Junior
+K6N, K&N
+K & Ns|K&Ns|K&N, K&N's
+Kelloggs|Kellogs, Kellogg's
+Killsgerms,Kills germs
+kit kat, KitKat
+Kratingdaeng, Krating daeng
+Krunch, Crunch
+Kunnagosht, Kunna gosht
+L\.| L | L$, Large 
+label, label 
+lactogen, lactogen 
+lactogrow|lactrogrow, lacto grow
+lactoless, lacto less 
+Lactose, Lactose 
+lagre, large
+lahori , lahori 
+Lamb 6,Lamb &
+lanolin 6, lanolin & 
+large, Large
+lasting, lasting
+latte, latte 
+lavender, lavender 
+layerd, layered 
+leather, leather
+leaves, leaves 
+lemon, Lemon
+lemon, lemon 
+lemon 6,Lemon &
+Lemonmax, Lemon max
+Leogentle, Leo gentle
+lice, lice 
+Licky, Lucky
+Life Buoy|Lifebouoy, Lifebuoy
+light, light 
+Light Er, Lighter
+lime, lime 
+lime 6,Lime &
+line, line 
+lion , lion 
+lip, lip 
+Lip Ton, Lipton
+liquid, liquid 
+Liter,Litre
+Lition, Lotion
+logically, logically 
+loive, olive
+london, london
+London, London 
+long, long 
+Long 6,Long &
+Lorel|Loreral,Loreal
+lotion|lotiion, lotion  
+Lovelatter, Love letters
+lovely, lovely 
+Lovely 6,Lovely &
+luxurious, luxurious 
+luxury, luxury 
+lychee, lychee 
+M\.| M | M$, Medium
+M&M\'s, M&M's
+M&Ms|M&Ms|M&M\'S|M6Ms|M6M|M & M,M&M's
+macroni, Macaroni
+Malt 6,Malt &
+Malysia,(Malaysia)
+Mango, Mango 
+Mango 6,Mango &
+Marinda, Mirinda
+Marks 6,Marks &
+Massagelotion, Massage lotion
+Mayogarlics|Mayogarlic, Mayo Garlic
+Mayonnaiselight, Mayonnaise light
+Me O, Me-O
+Medicsm, Medicam
+Mentoswhite, Mentos white
+Midi, Medium
+milk, milk 
+Milk 6,Milk &
+Mirinda Orange, Mirinda
+Mistinegoat, Mistine goat
+Mlice, Medium lice
+Moisturisers 6 Vitamin, Moisturisers & Vitamin
+Moon 6,Moon &
+Moplotion, Mop lotion
+Mountain Mountain Dew, Mountain Dew
+Mountain Mountain Dew, Mountain Dew
+Mouthwash, Mouth wash
+Munchys, Munchy's
+Mwelumpuhkan, Melumpuhkan
+Naked 0 Volume, Naked Volume
+Natural 6,Natural &
+Natural 6,Natural &
+Nectar 6,Nectar &
+Nector, Nector 
+Nestle Fruit, Nestle Fruita
+Nestle Fruitaa, Nestle Fruita
+New,
+new, new 
+New 6 Imported, New & Imported
+Nmouth, Mouth
+Nnourish &Protect, Nourish & Protect
+Nourish 6,Nourish &
+Nourished 6,Nourished &
+Nourishing 6,Nourishing &
+Nourishing 6 Protect, Nourishing & Protect
+Nourshing, Nourishing
+Novagold, Nova gold
+nur pur, Nurpur
+Nurpure, Nurpur
+Odourlesslow, Odour less low
+Oilve,Olive
+Olpers|Olper,Olper's
+Olperslassi, Olpers Lassi
+Oral B, Oral-B
+Orange, Orange 
+Oriental 6,Oriental &
+Original 6,Original &
+Orignal, Original
+Oriignal, Original
+P.Towel, Paper Towel
+pack, pack 
+Pack Et, Packet
+Paids ,Pads
+Pampers|Pamper, Pampers
+Paste 6,Paste &
+Pcific, Pacific
+Pcifier, Pacifier
+Pck, Pack
+Pcsl, Pcs Large
+Peach R Passion, Peach & Passion
+Pear 6,Pear &
+Pearl 6,Pearl &
+Pearlglow, Pearl glow
+Peek Freans|Peek Frean|Peek Freen|Peak Freans, Peek Freans
+Peppermint, Pepper Mint
+Pepsi cola, Pepsi
+Pinapple, Pineapple
+Pineapple, Pineapple 
+Pinsl, Pins
+Pk, (Pk)
+Play Boys|Play Boy,Playboy
+Plup, Pulp
+Pluslime, Plus lime
+Pluslimegreen, Plus lime green
+Pons, Ponds
+Popocorn,Popcorn
+Pore, Pour
+Power 6,Power &
+Premiumgold, Premium gold
+Princh, Prince
+Pringgles, Pringles
+Protect 6,Protect &
+Protectg-Gum, Protect Gum
+Protein 6,Protein &
+Pulmonollozenges, Pulmonol Lozenges
+Pure 6,Pure &
+Purelife, Pure life
+Purify 6,Purify &
+Purplelotus, Purple lotus
+Push 6,Push &
+R6R, R&R
+Rain Bow, Rainbow
+Rarsasi, Rasasi
+Rasberry, Raspberry
+Realation, Relation
+Refilllavender, Refill lavender
+Refresh 6,Refresh &
+Refreshed 6,Refreshed &
+Refreshing 6,Refreshing &
+Repair 6,Repair &
+Resisit 3 Anti, Resist & Anti
+Restore 6,Restore &
+Rice 6,Rice &
+Rich 6,Rich &
+Ringguard, Ring guard
+Rssses, Reese's
+Ruitzla, Ruitz La
+S Lice, Slice
+S Lice S, Slices
+S/Africa|South/Africa|Soutj Africa, (South Africa)
+S\.Free|S\. Free , Sugar Free
+Ropya,Royal
+Bevera Gel Emon,Beverage lemon
+Sabutlal, Sabut lal
+Saeedghani, Saeed ghani
+Safe 6,Safe &
+safe guard, Safeguard
+Salt 6,Salt &
+San I Tary, Sanitary
+Sani Plast, Saniplast
+Sassogold, Sasso gold
+Saucelo, Sauce
+Saudia, (Saudia)
+S/Arabia, (Saudia Arabia) 
+Scalpcare|Sclapcare|Sclape Care, Scalp care
+Schwarzkopfgliss|Schwarzkophgliss, Schwarzkopf Gliss
+Scissers, Scissors
+Seedslong, Seeds long 
+6 Conditioner,& Conditioner
+Shampoo|Shampo, Shampoo
+Shampoo 6|Shampo 6|Shamp 6, Shampoo &
+Shampoo 6 Conditioner|Shampo 6 Conditioner|Shampoo And Conditioner|Shampoo & Con,Shampoo & Conditioner
+Color, Colour
+Loreal 6 Oil, Loreal & Oil
+Long 6, Long &
+Long 6 Strong, Long & Strong
+luminous, luminous 
+Apricot, Apricot 
+Garnire, Garnier
+British, British 
+last, last 
+Italy, (Italy)
+Egypt, (Egypt)
+Mango 6 Ornage, Mango & Orange
+Shanlever, Shan lever
+Sharbat-E- Sandal, Sharbat-E-Sandal
+Shavinggel, Shaving gel
+Shea 6 Cocoa, Shea & Cocoa
+Shiwergel, Shower gel
+Shotlive, Shot live
+Showergel, Shower gel
+Silk 6,Silk &
+Silky 6,Silky &
+Skimmed, Skimmed 
+Slim6 Smart, Slim & Smart
+Smooth & Strongel|Smooth & Stronge,Smooth & Strong
+Smooth 6,Smooth &
+Snap 6,Snap &
+soap, soap 
+Soapgreen, Soap green
+Sof Touch,Soft Touch
+Sofr|Sopft,Soft
+Soft 6,Soft &
+Softy 6, Soft &
+Spary,Spray
+Spcy, Spicy
+Speacial|Spcial, Special
+Spearment, Spearmint
+Speghetti, Spaghetti
+sprite drink, Sprite
+Ssunsilk, Sunsilk
+St\.Ives|St\.Ive, St. Ives 
+Stillmans|Stillman|Still Mans,Stillmans
+Straigth, Straight
+Strawbeery|Strawbery|Straw Berry, Strawberry 
+Strawberry 6,Strawberry &
+Strength 6, Strength &
+Strong 6,Strong &
+Stronge, Strong
+Stronge 6 Healtyh, Strong & Health
+Stylinggel,Styling Gel
+Sudu Cream, Sudo Cream
+Sugarfree|S\.F, Sugar Free
+Sweetner, Sweetener
+Synthe Tic, Synthetic
+T/P, Tooth Paste
+T\.Roll, Toilet Roll
+Talc, Talc 
+Tapalgreen, Tapal Green
+Thailand|Thai, (Thailand)
+Thick & Strongel, Thick & Strong
+Tiwst, Twist
+Totoal, Total
+Touchme, Touch me
+Tree 6 Eucayptus, Tree & Eucayptus
+Tressemme|Tresemme|Tresemm|Treseme,Tresemme
+Tu Lip, TuLip 
+U\.S\.A,(Usa)
+Uk , (Uk) 
+V/, Value  
+Vanila, Vanila 
+Vase Line|Vasolive|Vese Line, VaseLine 
+Vera 6 Cucumber, Vera & Cucumber
+very very, very
+vital, Vital
+Volume 6,Volume &
+Voluminzing,Volumizing
+Volune, Volume
+Washgel, Wash gel
+Washinf, Washing
+Washliquid, Wash Liquid
+Wheateble, Wheatable
+Whiteninggold, Whitening Gold
+wipes, wipes 
+Withlamb,With lamb
+Withlamp, With lamp
+Wood Wards|Wood Ward,Wood Wards 
+X Chocolate, Axe Chocolate
+xl,XL
+Xxl,XXL 
+Yardleylondon, Yardley London
+Zzoop, Zoop
